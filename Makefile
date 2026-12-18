@@ -1,5 +1,5 @@
 TOOL := go run github.com/runway-templates/schema/cmd/tool@latest
-IMAGE ?= ghcr.io/tailscale/tsidp:v0.0.21
+IMAGE ?= ghcr.io/tailscale/tsidp:v0.0.23
 
 .PHONY: test lint build run-dev
 

@@ -4,7 +4,7 @@ kind: Template
 
 metadata:
   name: tsidp
-  version: 0.1.0
+  version: 0.2.0
   displayName: tsidp
   description: |
     OIDC identity provider backed by Tailscale: log in to your apps with the
@@ -47,8 +47,8 @@ inputs:
 
   image_tag:
     type: string
-    default: "v0.0.21"
-    enum: ["v0.0.21", "v0.0.20"]
+    default: "v0.0.23"
+    enum: ["v0.0.23", "v0.0.22", "v0.0.21", "v0.0.20"]
     description: tsidp version.
 
 services:

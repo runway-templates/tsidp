@@ -1,0 +1,6 @@
+rules:
+  unpinned-uses:
+    config:
+      policies:
+        "runway-templates/*": ref-pin
+        "*": hash-pin

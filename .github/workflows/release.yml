@@ -1,0 +1,13 @@
+name: release
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  release:
+    permissions:
+      contents: write
+    uses: runway-templates/schema/.github/workflows/template-release.yml@main

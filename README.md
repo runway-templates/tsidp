@@ -4,7 +4,7 @@
 identity provider backed by Tailscale: log in to your apps with the
 Tailscale accounts your team already has.
 
-Single instance with state on a volume. tsidp v0.0.21.
+Single instance with state on a volume. tsidp v0.0.23.
 
 **tsidp is its own Tailscale node.** It is not served by Runway's router,
 but at `https://<hostname>.<tailnet-name>.ts.net` on your tailnet.
@@ -62,7 +62,7 @@ To change another [input](#inputs), add it as `key=value` at the end of the seco
 | `ts_authkey` | none, required | Auth key with `tag:tsidp`. Only used on the first start |
 | `hostname` | `idp` | Name on your tailnet. Part of the issuer URL, so pick it once |
 | `funnel` | `false` | Serve tsidp on the public internet, see [Funnel](#funnel) |
-| `image_tag` | `v0.0.21` | tsidp version |
+| `image_tag` | `v0.0.23` | tsidp version |
 
 ## Outputs
 
